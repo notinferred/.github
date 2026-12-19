@@ -1,8 +1,8 @@
 <p>
   <a href="https://notinferred.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./art/notinferred-dark.svg">
-      <img src="./art/notinferred-light.svg" width="100%" alt="notinferred">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/notinferred-dark.svg">
+      <img src="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/notinferred-light.svg" width="100%" alt="notinferred">
     </picture>
   </a>
 </p>
@@ -13,15 +13,15 @@ The open-source projects here include keypaste, Icons, and the CronRadar CLI and
 
 ### Selected work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./art/keypaste-dark.svg"><img src="./art/keypaste-light.svg" width="148" alt="keypaste"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/keypaste-dark.svg"><img src="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/keypaste-light.svg" width="148" alt="keypaste"></picture><br>
 An open-source password manager built around local KeePass files. You can share one field with a coding agent or pass a secret directly to a command.<br>
 [Website](https://keypaste.com/) · [Source](https://github.com/notinferred/keypaste) · [Download](https://keypaste.com/download/)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./art/cronradar-dark.svg"><img src="./art/cronradar-light.svg" width="142" alt="CronRadar"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/cronradar-dark.svg"><img src="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/cronradar-light.svg" width="142" alt="CronRadar"></picture><br>
 A monitor for scheduled jobs that fail, stall, or miss a run. Connect your scheduler to catch new jobs that never send their first check-in.<br>
 [Website](https://cronradar.com/) · [CLI source](https://github.com/notinferred/cronradar-cli) · [SDKs](https://docs.cronradar.com/sdks)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./art/massoutage-dark.svg"><img src="./art/massoutage-light.svg" width="176" alt="MassOutage"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/massoutage-dark.svg"><img src="https://raw.githubusercontent.com/notinferred/.github/main/profile/art/massoutage-light.svg" width="176" alt="MassOutage"></picture><br>
 A live map of U.S. power outages with a decade of county history. The API lets you bring utility reports into your own dashboard.<br>
 [Website](https://massoutage.com/) · [API](https://massoutage.com/developers) · [Data sources](https://massoutage.com/data/sources)
 
